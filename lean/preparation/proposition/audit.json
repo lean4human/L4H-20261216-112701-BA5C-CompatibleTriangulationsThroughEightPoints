@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At eight points a triangular hull can enclose five interior vertices.",
+      "clause": "size",
+      "conclusion": "The second branch of Bui Theorem 1.2 reports the exhaustive verification through eight total points. A triangular hull with five interior points at size eight lies outside the preceding three interior point case.",
+      "definitions": "The bound of eight includes the endpoint and applies to the whole configuration.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The universal assertion covers all sizes from three through eight.",
+      "scope_and_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eight points a triangular hull can enclose five interior vertices.",
+      "clause": "verification",
+      "conclusion": "The second branch of Bui Theorem 1.2 reports the exhaustive verification through eight total points. A triangular hull with five interior points at size eight lies outside the preceding three interior point case.",
+      "definitions": "The verification supplies a common mesh after a freely chosen permutation.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The two general position sets have equal total sizes and equal boundary counts.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "The universal assertion covers all sizes from three through eight.",
+      "scope_and_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2a5d45ca44e7c31318b5959887e5af06fe63b6808cdcb2ff66cfd0d502d9bbbd",
+  "repository": "lean4human/L4H-20261216-112701-BA5C-CompatibleTriangulationsThroughEightPoints",
+  "reviewer_operation": "site-review-k5OwvqZObkQ11d8laA0nZvNkNwUoeUyjhhEKCnR6VpQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second branch of Bui Theorem 1.2 reports the exhaustive verification through eight total points. A triangular hull with five interior points at size eight lies outside the preceding three interior point case.",
+  "source_digest": "90b19edb317334149a2aaf1033ee3783841f0b7ac8718428d640475ac706ca02",
+  "target_id": "proposition"
+}
