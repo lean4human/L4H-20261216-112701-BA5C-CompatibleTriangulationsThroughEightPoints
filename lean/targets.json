@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fffa326ca9a1aa6ae6ec860c2f982003ce09a1014e62c31ca295790d61318dc2",
-      "source": {
-        "revision": "db8b56a6ee52b05f80504bb6302b5b5d1409cb44",
-        "path": "README.md",
-        "sha256": "90b19edb317334149a2aaf1033ee3783841f0b7ac8718428d640475ac706ca02",
-        "authors": [
-          "Oswin Aichholzer",
-          "Franz Aurenhammer",
-          "Ferran Hurtado",
-          "Hannes Krasser"
-        ],
-        "locator": "Problem 38, Partial and Related Results, verification through eight points",
-        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result."
-      },
       "reading": {
         "en": {
           "statement": "Two planar sets in general position with equal sizes and equal hull sizes admit compatible triangulations if each has at most eight points in total.",
@@ -38,7 +23,46 @@
           "title": "总点数至多为八的兼容三角剖分",
           "value": "该有限范围包含凸包为三角形且有五个内部点的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The upper endpoint eight is included. Sets with nine points are not covered.",
+        "correspondence": {
+          "conclusion": "Some vertex permutation lets both convex hulls use the same family of labelled triangular faces.",
+          "correspondence": "After reindexing the second point set by a permutation, the two triangulations have the same vertex triples. A separating three cycle cannot be included as a face over other vertices.",
+          "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. A supporting linear functional detects hull boundary points.",
+          "hypotheses": "Each set has at least three distinct points and no collinear triple. Triangulations cover the convex hull, use all input points and have no extra vertices. Compatibility means a vertex bijection matching triangular faces in both directions.",
+          "reviewer": "site-review-k5OwvqZObkQ11d8laA0nZvNkNwUoeUyjhhEKCnR6VpQ",
+          "scope": "The entire point set is counted. No search algorithm or claim beyond eight points is part of the conclusion.",
+          "source_statement": "Two planar sets in general position with equal sizes and equal hull sizes admit compatible triangulations if each has at most eight points in total."
+        },
+        "dependencies": "Mathlib convex hull and finite cardinality. Theorem 1.2 of Bui records both ranges, used here only to check the attribution and endpoints.",
+        "domains": "Two finite sets in the real plane, indexed by the same finite type. The hull is two dimensional.",
+        "evidence": {
+          "audit_sha256": "e28ae3d2dd9f2b85ae61a1dbd919e3ef2699de9bcefbcfd10b5477affbaa0cf7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2a5d45ca44e7c31318b5959887e5af06fe63b6808cdcb2ff66cfd0d502d9bbbd"
+        },
+        "nonvacuity": "A triangle with five generic interior points reaches the size bound exactly.",
+        "preparer": "site-publication-db8b56a6ee52b05f80504bb6302b5b5d1409cb44",
+        "reviewer": "site-review-k5OwvqZObkQ11d8laA0nZvNkNwUoeUyjhhEKCnR6VpQ",
+        "source_sha256": "90b19edb317334149a2aaf1033ee3783841f0b7ac8718428d640475ac706ca02",
+        "target_digest": "fffa326ca9a1aa6ae6ec860c2f982003ce09a1014e62c31ca295790d61318dc2"
+      },
+      "source": {
+        "authors": [
+          "Oswin Aichholzer",
+          "Franz Aurenhammer",
+          "Ferran Hurtado",
+          "Hannes Krasser"
+        ],
+        "locator": "Problem 38, Partial and Related Results, verification through eight points",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Ferran Hurtado and Hannes Krasser with this result.",
+        "revision": "db8b56a6ee52b05f80504bb6302b5b5d1409cb44",
+        "sha256": "90b19edb317334149a2aaf1033ee3783841f0b7ac8718428d640475ac706ca02"
+      },
+      "state": "ready",
+      "target_digest": "fffa326ca9a1aa6ae6ec860c2f982003ce09a1014e62c31ca295790d61318dc2"
     }
   }
 }
